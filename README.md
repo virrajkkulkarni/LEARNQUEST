@@ -74,18 +74,3 @@
 
 * **Environmental:** Reduces paper waste from notebooks and printing through digital assessments.
 
-
-
-## ⚠️ Risk Mitigation
-
-| Risk | Strategy |
-| --- | --- |
-| **Unreliable Connectivity** | Automatic syncing of locally cached lessons.
-
- |
-| **Device Constraints** | Graphics optimization for low-end devices.
-
- |
-| **Low Digital Literacy** | Interactive language-specific tutorials.
-
- |
